@@ -43,6 +43,7 @@ internal class PlaygroundAndroidBasePlugin : Plugin<Project> {
         }
 
         dependencies.add("testImplementation", libs.`kotlin-test-junit`)
+        dependencies.add("androidTestImplementation", libs.`androidx-junit`)
         dependencies.add("coreLibraryDesugaring", libs.`android-desugarJdkLibs`.get())
     }
 

@@ -70,6 +70,7 @@ internal class PlaygroundVersions(catalog: VersionCatalog) {
 internal class PlaygroundLibraries(catalog: VersionCatalog) {
     val `android-security-lint` by catalog
     val `android-desugarJdkLibs` by catalog
+    val `androidx-junit` by catalog
     val `kotlin-test` by catalog
     val `kotlin-test-junit` by catalog
 

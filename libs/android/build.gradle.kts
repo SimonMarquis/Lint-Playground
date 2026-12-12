@@ -5,6 +5,4 @@ plugins {
 
 dependencies {
     api(project(":libs-jvm"))
-
-    androidTestImplementation(libs.androidx.junit)
 }
