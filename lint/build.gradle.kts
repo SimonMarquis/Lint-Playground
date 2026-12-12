@@ -17,9 +17,7 @@ publishing {
     publications {
         register<MavenPublication>("Lint") {
             artifactId = "lint"
-            afterEvaluate {
-                from(components.getByName("release"))
-            }
+            from(components.getByName("release"))
             pom {
                 name = "Lint rules"
                 description = "Android Lint rules"
