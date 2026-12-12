@@ -13,8 +13,10 @@ java {
 kotlin.compilerOptions.jvmTarget = JvmTarget.JVM_17
 
 // Compile lint rules when IDE sync to always have up-to-date rules.
-tasks.maybeCreate("prepareKotlinIdeaImport")
-    .dependsOn(tasks.assemble)
+tasks.maybeCreate("prepareKotlinIdeaImport").apply {
+    group = "ide"
+    description = "Compile lint rules when IDE sync to always have up-to-date rules."
+}.dependsOn(tasks.assemble)
 
 dependencies {
     compileOnly(libs.lint.api)
