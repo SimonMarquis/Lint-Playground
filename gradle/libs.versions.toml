@@ -4,7 +4,7 @@ targetSdk = "37"
 compileSdk = "37"
 
 agp = "9.5.3"
-android-tools = "32.2.1"
+android-tools = "32.5.3"
 kgp = "2.5.0"
 
 [libraries]
